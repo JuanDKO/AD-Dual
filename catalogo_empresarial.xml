@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+    Este es un ejemplo de un documento XML de estructura empresarial.
+    Representa un catálogo simplificado de productos para intercambio B2B.
+-->
+<catalogo xmlns="http://www.empresa.com/catalogo"
+          fecha_exportacion="2023-11-20T10:00:00">
+          
+    <metadatos>
+        <exportador id="EXP-2023">
+            <nombre>Suministros Informáticos S.L.</nombre>
+            <contacto email="ventas@suministros.com">+34 912345678</contacto>
+        </exportador>
+        <licencia tipo="Commercial">Uso exclusivo para distribuidores.</licencia>
+    </metadatos>
+
+    <productos>
+        <producto id="PROD-001" disponible="true">
+            <nombre>Laptop Pro 15</nombre>
+            <categoria>Portátiles</categoria>
+            <descripcion><![CDATA[Portátil de alto rendimiento con <strong style="color: red">pantalla 4K</strong>.]]></descripcion>
+            <precios moneda="EUR">
+                <base>1200.00</base>
+                <impuestos tipo="IVA" porcentaje="21">252.00</impuestos>
+                <final>1452.00</final>
+            </precios>
+            <stock almacen="Central">50</stock>
+            <stock almacen="Sur">12</stock>
+        </producto>
+        
+        <producto id="PROD-002" disponible="false">
+             <nombre>Monitor Ultrawide 34"</nombre>
+             <categoria>Periféricos</categoria>
+             <precios moneda="EUR">
+                 <base>450.00</base>
+             </precios>
+             <nota>Descatalogado por fabricante</nota>
+        </producto>
+    </productos>
+
+</catalogo>

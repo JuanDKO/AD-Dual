@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<factura id="F-2023-001">
+    <emisor>
+        <nombre>Empresa Tech S.L.</nombre>
+        <nif>B12345678</nif>
+        <direccion>Calle Innovación 1, Madrid</direccion>
+    </emisor>
+    <cliente>
+        <nombre>Juan Pérez</nombre>
+        <nif>12345678Z</nif>
+    </cliente>
+    <items>
+        <item>
+            <descripcion>Servidor Dell PowerEdge</descripcion>
+            <cantidad>2</cantidad>
+            <precio_unitario moneda="EUR">1500.00</precio_unitario>
+            <total>3000.00</total>
+        </item>
+        <item>
+            <descripcion>Licencia Windows Server</descripcion>
+            <cantidad>1</cantidad>
+            <precio_unitario moneda="EUR">800.00</precio_unitario>
+            <total>800.00</total>
+        </item>
+    </items>
+    <totales>
+        <base_imponible>3800.00</base_imponible>
+        <iva porcentaje="21">798.00</iva>
+        <total_factura>4598.00</total_factura>
+    </totales>
+</factura>
